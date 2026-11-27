@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target monitor[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/monitor.dir/src/monitor.cpp.o[0m
+[100%] [32m[1mLinking CXX executable monitor[0m
+[100%] Built target monitor
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/lib/demo_monitor/monitor
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/package_run_dependencies/demo_monitor
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/parent_prefix_path/demo_monitor
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/ament_prefix_path.sh
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/ament_prefix_path.dsv
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/path.sh
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/path.dsv
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.bash
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.sh
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.zsh
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.dsv
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/package.dsv
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/packages/demo_monitor
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/cmake/demo_monitorConfig.cmake
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/cmake/demo_monitorConfig-version.cmake
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/package.xml

@@ -1,0 +1,26 @@
+[0.031s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor -- -j8 -l8
+[0.193s] [35m[1mConsolidate compiler generated dependencies of target monitor[0m
+[0.247s] [ 50%] [32mBuilding CXX object CMakeFiles/monitor.dir/src/monitor.cpp.o[0m
+[9.097s] [100%] [32m[1mLinking CXX executable monitor[0m
+[9.670s] [100%] Built target monitor
+[9.685s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor -- -j8 -l8
+[9.689s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor
+[9.695s] -- Install configuration: ""
+[9.696s] -- Execute custom install script
+[9.697s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/lib/demo_monitor/monitor
+[9.707s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/package_run_dependencies/demo_monitor
+[9.716s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/parent_prefix_path/demo_monitor
+[9.723s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/ament_prefix_path.sh
+[9.729s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/ament_prefix_path.dsv
+[9.736s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/path.sh
+[9.743s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/path.dsv
+[9.749s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.bash
+[9.756s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.sh
+[9.763s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.zsh
+[9.769s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.dsv
+[9.777s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/package.dsv
+[9.784s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/packages/demo_monitor
+[9.792s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/cmake/demo_monitorConfig.cmake
+[9.799s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/cmake/demo_monitorConfig-version.cmake
+[9.807s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/package.xml
+[9.816s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor

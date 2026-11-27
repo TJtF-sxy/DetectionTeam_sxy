@@ -1,0 +1,4 @@
+Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes -- -j8 -l8
+Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes -- -j8 -l8
+Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes
+Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes

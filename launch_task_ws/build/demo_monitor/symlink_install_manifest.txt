@@ -1,0 +1,16 @@
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/lib/demo_monitor/monitor
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/package_run_dependencies/demo_monitor
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/parent_prefix_path/demo_monitor
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/ament_prefix_path.sh
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/ament_prefix_path.dsv
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/path.sh
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/path.dsv
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.bash
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.sh
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.zsh
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.dsv
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/package.dsv
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/packages/demo_monitor
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/cmake/demo_monitorConfig.cmake
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/cmake/demo_monitorConfig-version.cmake
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/package.xml

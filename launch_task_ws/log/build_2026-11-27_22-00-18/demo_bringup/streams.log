@@ -1,0 +1,50 @@
+[0.191s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup': AMENT_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:/opt/ros/humble /usr/bin/cmake /home/suixi/DetectionTeam_sxy/launch_task_ws/src/demo_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup
+[0.383s] -- The C compiler identification is GNU 11.4.0
+[0.932s] -- The CXX compiler identification is GNU 11.4.0
+[1.251s] -- Detecting C compiler ABI info
+[1.463s] -- Detecting C compiler ABI info - done
+[1.469s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.469s] -- Detecting C compile features
+[1.469s] -- Detecting C compile features - done
+[1.472s] -- Detecting CXX compiler ABI info
+[1.701s] -- Detecting CXX compiler ABI info - done
+[1.707s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.708s] -- Detecting CXX compile features
+[1.708s] -- Detecting CXX compile features - done
+[1.710s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.848s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.924s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.950s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[2.052s] -- Added test 'flake8' to check Python code syntax and style conventions
+[2.054s] -- Added test 'lint_cmake' to check CMake code style
+[2.056s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[2.058s] -- Added test 'xmllint' to check XML markup files
+[2.062s] -- Configuring done
+[2.067s] -- Generating done
+[2.070s] -- Build files have been written to: /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup
+[2.076s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup' returned '0': AMENT_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:/opt/ros/humble /usr/bin/cmake /home/suixi/DetectionTeam_sxy/launch_task_ws/src/demo_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup
+[2.078s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup': AMENT_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup -- -j8 -l8
+[2.131s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup' returned '0': AMENT_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup -- -j8 -l8
+[2.142s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup': AMENT_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup
+[2.148s] -- Install configuration: ""
+[2.148s] -- Execute custom install script
+[2.149s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/basic.launch.py
+[2.156s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/chain.lauch.py
+[2.163s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/basic.launch.py
+[2.163s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/chain.lauch.py
+[2.164s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/ament_index/resource_index/package_run_dependencies/demo_bringup
+[2.171s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/ament_index/resource_index/parent_prefix_path/demo_bringup
+[2.177s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/environment/ament_prefix_path.sh
+[2.185s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/environment/ament_prefix_path.dsv
+[2.193s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/environment/path.sh
+[2.201s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/environment/path.dsv
+[2.210s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/local_setup.bash
+[2.223s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/local_setup.sh
+[2.236s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/local_setup.zsh
+[2.245s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/local_setup.dsv
+[2.253s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/package.dsv
+[2.261s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/ament_index/resource_index/packages/demo_bringup
+[2.270s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/cmake/demo_bringupConfig.cmake
+[2.278s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/cmake/demo_bringupConfig-version.cmake
+[2.284s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/package.xml
+[2.294s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup' returned '0': AMENT_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes:/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor:/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup

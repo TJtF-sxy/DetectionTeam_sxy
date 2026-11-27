@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes/talker" "/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes/listener" "TARGETS" "talker" "listener" "DESTINATION" "lib/my_launch_demo_nodes")

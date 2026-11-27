@@ -1,0 +1,36 @@
+[0.171s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/suixi/DetectionTeam_sxy/launch_task_ws/src/demo_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup
+[0.403s] -- The C compiler identification is GNU 11.4.0
+[0.987s] -- The CXX compiler identification is GNU 11.4.0
+[1.315s] -- Detecting C compiler ABI info
+[1.547s] -- Detecting C compiler ABI info - done
+[1.553s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.554s] -- Detecting C compile features
+[1.555s] -- Detecting C compile features - done
+[1.558s] -- Detecting CXX compiler ABI info
+[1.782s] -- Detecting CXX compiler ABI info - done
+[1.788s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.788s] -- Detecting CXX compile features
+[1.789s] -- Detecting CXX compile features - done
+[1.795s] -- Found ament_cmake: 1.3.15 (/opt/ros/humble/share/ament_cmake/cmake)
+[1.940s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[1.999s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[3.272s] [31mCMake Error at CMakeLists.txt:10 (find_package):
+[3.273s]   By not providing "Findlaunch.cmake" in CMAKE_MODULE_PATH this project has
+[3.273s]   asked CMake to find a package configuration file provided by "launch", but
+[3.273s]   CMake did not find one.
+[3.273s] 
+[3.273s]   Could not find a package configuration file provided by "launch" with any
+[3.273s]   of the following names:
+[3.273s] 
+[3.273s]     launchConfig.cmake
+[3.273s]     launch-config.cmake
+[3.273s] 
+[3.273s]   Add the installation prefix of "launch" to CMAKE_PREFIX_PATH or set
+[3.273s]   "launch_DIR" to a directory containing one of the above files.  If "launch"
+[3.273s]   provides a separate development package or SDK, be sure it has been
+[3.273s]   installed.
+[3.273s] 
+[3.273s] [0m
+[3.273s] -- Configuring incomplete, errors occurred!
+[3.273s] See also "/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup/CMakeFiles/CMakeOutput.log".
+[3.277s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_bringup' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/suixi/DetectionTeam_sxy/launch_task_ws/src/demo_bringup -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup

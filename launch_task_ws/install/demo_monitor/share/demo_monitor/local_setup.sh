@@ -1,0 +1,1 @@
+/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor/ament_cmake_environment_hooks/local_setup.sh
