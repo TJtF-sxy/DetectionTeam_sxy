@@ -28,7 +28,7 @@ def generate_launch_description():
         package='my_launch_demo_nodes',
         executable='listener',
         output='screen',
-        remappings=[('chatter', topic)],
+        #remappings=[('chatter', topic)],
     )
 
     return LaunchDescription([

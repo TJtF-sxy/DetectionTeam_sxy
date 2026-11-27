@@ -1,0 +1,24 @@
+[0.029s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor -- -j8 -l8
+[0.138s] [35m[1mConsolidate compiler generated dependencies of target monitor[0m
+[0.176s] [100%] Built target monitor
+[0.188s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor -- -j8 -l8
+[0.198s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor
+[0.205s] -- Install configuration: ""
+[0.206s] -- Execute custom install script
+[0.207s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/lib/demo_monitor/monitor
+[0.207s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/package_run_dependencies/demo_monitor
+[0.207s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/parent_prefix_path/demo_monitor
+[0.208s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/ament_prefix_path.sh
+[0.208s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/ament_prefix_path.dsv
+[0.208s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/path.sh
+[0.209s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/environment/path.dsv
+[0.209s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.bash
+[0.209s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.sh
+[0.209s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.zsh
+[0.210s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/local_setup.dsv
+[0.210s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/package.dsv
+[0.220s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/ament_index/resource_index/packages/demo_monitor
+[0.220s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/cmake/demo_monitorConfig.cmake
+[0.220s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/cmake/demo_monitorConfig-version.cmake
+[0.221s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_monitor/share/demo_monitor/package.xml
+[0.223s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/demo_monitor

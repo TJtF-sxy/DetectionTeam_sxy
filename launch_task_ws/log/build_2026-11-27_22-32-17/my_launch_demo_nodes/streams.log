@@ -1,0 +1,27 @@
+[0.027s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes -- -j8 -l8
+[0.165s] [ 25%] [32mBuilding CXX object CMakeFiles/talker.dir/src/talker.cpp.o[0m
+[0.165s] [ 75%] Built target listener
+[4.553s] [100%] [32m[1mLinking CXX executable talker[0m
+[4.871s] [100%] Built target talker
+[4.881s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes -- -j8 -l8
+[4.884s] Invoking command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes
+[4.890s] -- Install configuration: ""
+[4.891s] -- Execute custom install script
+[4.891s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/lib/my_launch_demo_nodes/talker
+[4.892s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/lib/my_launch_demo_nodes/listener
+[4.892s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/ament_index/resource_index/package_run_dependencies/my_launch_demo_nodes
+[4.892s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/ament_index/resource_index/parent_prefix_path/my_launch_demo_nodes
+[4.892s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/environment/ament_prefix_path.sh
+[4.893s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/environment/ament_prefix_path.dsv
+[4.893s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/environment/path.sh
+[4.893s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/environment/path.dsv
+[4.893s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/local_setup.bash
+[4.893s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/local_setup.sh
+[4.893s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/local_setup.zsh
+[4.894s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/local_setup.dsv
+[4.894s] -- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/package.dsv
+[4.902s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/ament_index/resource_index/packages/my_launch_demo_nodes
+[4.902s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/cmake/my_launch_demo_nodesConfig.cmake
+[4.902s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/cmake/my_launch_demo_nodesConfig-version.cmake
+[4.903s] -- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/package.xml
+[4.904s] Invoked command in '/home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --install /home/suixi/DetectionTeam_sxy/launch_task_ws/build/my_launch_demo_nodes

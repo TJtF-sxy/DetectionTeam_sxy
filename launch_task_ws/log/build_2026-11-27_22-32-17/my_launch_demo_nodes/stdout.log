@@ -1,0 +1,23 @@
+[ 25%] [32mBuilding CXX object CMakeFiles/talker.dir/src/talker.cpp.o[0m
+[ 75%] Built target listener
+[100%] [32m[1mLinking CXX executable talker[0m
+[100%] Built target talker
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/lib/my_launch_demo_nodes/talker
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/lib/my_launch_demo_nodes/listener
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/ament_index/resource_index/package_run_dependencies/my_launch_demo_nodes
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/ament_index/resource_index/parent_prefix_path/my_launch_demo_nodes
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/environment/path.sh
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/environment/path.dsv
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/local_setup.bash
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/local_setup.sh
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/local_setup.zsh
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/local_setup.dsv
+-- Symlinking: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/package.dsv
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/ament_index/resource_index/packages/my_launch_demo_nodes
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/cmake/my_launch_demo_nodesConfig.cmake
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/cmake/my_launch_demo_nodesConfig-version.cmake
+-- Up-to-date symlink: /home/suixi/DetectionTeam_sxy/launch_task_ws/install/my_launch_demo_nodes/share/my_launch_demo_nodes/package.xml

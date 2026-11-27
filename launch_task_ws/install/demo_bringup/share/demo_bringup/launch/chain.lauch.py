@@ -1,1 +1,0 @@
-/home/suixi/DetectionTeam_sxy/launch_task_ws/src/demo_bringup/launch/chain.lauch.py
