@@ -1,7 +1,9 @@
 /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/basic.launch.py
 /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/chain.launch.py
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/chain_timer.launch.py
 /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/basic.launch.py
 /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/chain.launch.py
+/home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/launch/chain_timer.launch.py
 /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/ament_index/resource_index/package_run_dependencies/demo_bringup
 /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/ament_index/resource_index/parent_prefix_path/demo_bringup
 /home/suixi/DetectionTeam_sxy/launch_task_ws/install/demo_bringup/share/demo_bringup/environment/ament_prefix_path.sh
