@@ -1,0 +1,9 @@
+camera:
+  sn: ""                    # 留空则自动选择第一台相机
+  exposure_time_us: 2000.0  # 微秒，遵循“不过曝”原则，优先用曝光提亮
+  gain_db: 0.0              # 低增益，避免噪声放大
+  width: 1440               # ROI 宽度，0 表示使用相机全幅
+  height: 1080              # ROI 高度
+  offset_x: 0
+  offset_y: 0
+  trigger_off: true         # 连续采集需关闭触发
