@@ -73,29 +73,29 @@ CMakeFiles/camera_capture.dir/src/main.cpp.o: CMakeFiles/camera_capture.dir/flag
 CMakeFiles/camera_capture.dir/src/main.cpp.o: ../src/main.cpp
 CMakeFiles/camera_capture.dir/src/main.cpp.o: CMakeFiles/camera_capture.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/suixi/work/DetectionTeam_sxy/daheng_camera/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/camera_capture.dir/src/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/camera_capture.dir/src/main.cpp.o -MF CMakeFiles/camera_capture.dir/src/main.cpp.o.d -o CMakeFiles/camera_capture.dir/src/main.cpp.o -c /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/main.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/camera_capture.dir/src/main.cpp.o -MF CMakeFiles/camera_capture.dir/src/main.cpp.o.d -o CMakeFiles/camera_capture.dir/src/main.cpp.o -c /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/main.cpp
 
 CMakeFiles/camera_capture.dir/src/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/camera_capture.dir/src/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/main.cpp > CMakeFiles/camera_capture.dir/src/main.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/main.cpp > CMakeFiles/camera_capture.dir/src/main.cpp.i
 
 CMakeFiles/camera_capture.dir/src/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/camera_capture.dir/src/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/main.cpp -o CMakeFiles/camera_capture.dir/src/main.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/main.cpp -o CMakeFiles/camera_capture.dir/src/main.cpp.s
 
 CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o: CMakeFiles/camera_capture.dir/flags.make
 CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o: ../src/camera_capture.cpp
 CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o: CMakeFiles/camera_capture.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/home/suixi/work/DetectionTeam_sxy/daheng_camera/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o -MF CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o.d -o CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o -c /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/camera_capture.cpp
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o -MF CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o.d -o CMakeFiles/camera_capture.dir/src/camera_capture.cpp.o -c /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/camera_capture.cpp
 
 CMakeFiles/camera_capture.dir/src/camera_capture.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing CXX source to CMakeFiles/camera_capture.dir/src/camera_capture.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/camera_capture.cpp > CMakeFiles/camera_capture.dir/src/camera_capture.cpp.i
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/camera_capture.cpp > CMakeFiles/camera_capture.dir/src/camera_capture.cpp.i
 
 CMakeFiles/camera_capture.dir/src/camera_capture.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling CXX source to assembly CMakeFiles/camera_capture.dir/src/camera_capture.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/camera_capture.cpp -o CMakeFiles/camera_capture.dir/src/camera_capture.cpp.s
+	/usr/bin/g++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/suixi/work/DetectionTeam_sxy/daheng_camera/src/camera_capture.cpp -o CMakeFiles/camera_capture.dir/src/camera_capture.cpp.s
 
 # Object files for target camera_capture
 camera_capture_OBJECTS = \
