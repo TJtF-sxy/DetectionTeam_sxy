@@ -21,7 +21,8 @@ int main(int argc, char** argv) {
     while (true) {
         CImageDataPointer image;
         if (!cam.grab(image, 1000)) {
-            std::cerr << "取图超时" << std::endl;
+            std::cerr << "取图超时或失败" << std::endl;
+            if (cv::waitKey(1) == 'q') break;
             continue;
         }
 

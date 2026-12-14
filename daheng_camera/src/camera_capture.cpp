@@ -1,7 +1,5 @@
 #include "camera_capture.h"
-
 #include <yaml-cpp/yaml.h>
-
 #include <iostream>
 
 namespace {
@@ -100,9 +98,11 @@ bool CameraCapture::applyConfig() {
     check("ExposureAuto OFF", GXSetEnumValueByString(device_, "ExposureAuto", "Off"));
     check("GainAuto OFF", GXSetEnumValueByString(device_, "GainAuto", "Off"));
 
-    // 触发模式：连续采集通常关闭触发
+    // 触发模式：连续采集通常关闭触发，否则显式开启
     if (config_.trigger_off) {
         check("TriggerMode OFF", GXSetEnumValueByString(device_, "TriggerMode", "Off"));
+    } else {
+        check("TriggerMode ON", GXSetEnumValueByString(device_, "TriggerMode", "On"));
     }
 
     // 曝光时间（微秒）

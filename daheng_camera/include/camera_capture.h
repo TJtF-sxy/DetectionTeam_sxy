@@ -10,14 +10,14 @@
 #include <GxIAPI.h>
 
 struct CameraConfig {
-    std::string sn;              // 相机序列号，为空则自动枚举第一台
-    double exposure_time_us;     // 曝光时间（微秒）
-    double gain_db;              // 增益（dB）
-    int width;                   // ROI 宽度，0 表示不设置
-    int height;                  // ROI 高度，0 表示不设置
-    int offset_x;
-    int offset_y;
-    bool trigger_off = true;     // 连续采集模式下通常关闭触发
+    std::string sn;                      // 相机序列号，为空则自动枚举第一台
+    double exposure_time_us = 2000.0;    // 曝光时间（微秒）
+    double gain_db = 0.0;                // 增益（dB）
+    int width = 0;                       // ROI 宽度，0 表示不设置
+    int height = 0;                      // ROI 高度，0 表示不设置
+    int offset_x = 0;
+    int offset_y = 0;
+    bool trigger_off = true;             // 连续采集模式下通常关闭触发
 };
 
 // 一帧图像的深拷贝，按 8bit 单通道像素解释，可直接交给 cv::Mat 引用
@@ -59,7 +59,7 @@ public:
     // 加载 YAML 配置
     bool loadConfig(const std::string& yaml_path);
 
-    // 初始化 SDK、打开相机、应用配置、开启流与采集
+    // 初始化 SDK、打开相机并应用配置
     bool open();
     bool start();
 
