@@ -1,6 +1,10 @@
 camera:
   sn: ""                    # 留空则自动选择第一台相机
-  exposure_time_us: 2000.0  # 微秒，遵循“不过曝”原则，优先用曝光提亮
+  exposure_time_us: 50000.0  # 微秒，遵循“不过曝”原则，优先用曝光提亮
+  balance_white_auto: off  # 自动白平衡
+  balance_white_red: 1.5039    # 白平衡红通道增益
+  balance_white_blue: 2.2773   # 白平衡蓝通道增益
+  balance_white_green: 1.0000  # 白平衡绿通道增益
   gain_db: 0.0              # 低增益，避免噪声放大
   width: 1440               # ROI 宽度，0 表示使用相机全幅
   height: 1080              # ROI 高度

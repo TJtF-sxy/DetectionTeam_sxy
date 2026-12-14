@@ -18,6 +18,10 @@ struct CameraConfig {
     int offset_x = 0;
     int offset_y = 0;
     bool trigger_off = true;             // 连续采集模式下通常关闭触发
+    bool balance_white_auto = false;     // 自动白平衡
+    double balance_white_red;   // 白平衡红通道增益
+    double balance_white_blue;  // 白平衡蓝通道增益
+    double balance_white_green; // 白平衡绿通道增益
 };
 
 // 一帧图像的深拷贝，按 8bit 单通道像素解释，可直接交给 cv::Mat 引用

@@ -34,6 +34,10 @@ bool CameraCapture::loadConfig(const std::string& yaml_path) {
         config_.offset_x         = cam["offset_x"].as<int>(0);
         config_.offset_y         = cam["offset_y"].as<int>(0);
         config_.trigger_off      = cam["trigger_off"].as<bool>(true);
+        config_.balance_white_auto = cam["balance_white_auto"].as<bool>(false);
+        config_.balance_white_red = cam["balance_white_red"].as<double>(1.6992);
+        config_.balance_white_blue = cam["balance_white_blue"].as<double>(1.6992);
+        config_.balance_white_green = cam["balance_white_green"].as<double>(1.6992);
         return true;
     } catch (const std::exception& e) {
         std::cerr << "加载 YAML 失败: " << e.what() << std::endl;

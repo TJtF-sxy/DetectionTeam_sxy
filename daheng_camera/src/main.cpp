@@ -27,18 +27,25 @@ int main(int argc, char** argv) {
         }
 
         // 将 CImageDataPointer 转为 cv::Mat 仅作演示
-        // 实际项目中建议结合 PixelFormat 做 Bayer→BGR 转换
         uint8_t* raw = static_cast<uint8_t*>(image->GetImageAddr());
         int h = image->GetHeight();
         int w = image->GetWidth();
-        cv::Mat mat(h, w, CV_8UC1, raw);   // 假设 Mono8；彩色需按 Bayer 转换
+        cv::Mat bayer(h, w, CV_8UC1, raw);
+        cv::Mat mat;
+        cv::cvtColor(bayer, mat, cv::COLOR_BayerBG2BGR);
 
-        cv::imshow("Daheng Capture", mat);
-        if (cv::waitKey(1) == 'q') break;
+        //cv::imshow("Daheng Capture", mat);
+        //if (cv::waitKey(1) == 'q') break;
+        // 注释掉这两行
+        static int frame_idx = 0;
+        if (++frame_idx % 30 == 0) {   // 每 30 帧存一张，避免刷盘太快
+            cv::imwrite("capture_" + std::to_string(frame_idx) + ".png", mat);
+            std::cout << "saved frame " << frame_idx << std::endl;
+        }
     }
 
     cam.stop();
     cam.close();
-    cv::destroyAllWindows();
+    //cv::destroyAllWindows();
     return 0;
 }
